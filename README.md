@@ -14,3 +14,12 @@ Open online first and wait for offline readiness. Test airplane mode by closing 
 
 ## Release verification
 v0.8: 16/16 user tests passed. v0.9: version and offline readiness confirmed; other device tests outstanding. v1.0: JavaScript syntax checked, not independently security audited or device-tested. Before using sensitive photos, verify migration, lock behavior and encrypted backup recovery using fictional data. Verify offline logging and recovery before relying on offline use. Keep prior backups. 
+
+## v1.0.1
+Recipe nutrient subtotals retain known values and mark incomplete totals. Previously logged entries are not changed; re-log affected recipes. Existing recipe ingredients are snapshots; replace ingredients with corrected library entries if needed.
+
+## v1.0.2 personal foods
+Four complete-core profiles seed once without overwriting matching foods. Other label starters require missing values or serving weights. Silk weight assumes the previously entered 239.7 g represents 250 mL; verify on your scale. Existing recipe snapshots are unchanged.
+
+## v1.1 partial label integration
+10 weight-based foods seeded once, 2 volume-only templates. Existing library records are preserved. JSON includes label metadata not yet displayed in diary. Other uploaded labels still require review. Back up all vaults before upgrading.

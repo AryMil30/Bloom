@@ -1,0 +1,227 @@
+[
+  {
+    "name": "Liquid I.V. Energy Sugar-Free Strawberry Kiwi",
+    "calories": 20,
+    "protein_g": 0,
+    "carbs_g": 4,
+    "fat_g": 0,
+    "fiber_g": null,
+    "sugar_g": 0,
+    "sodium_mg": 500,
+    "serving_g": 14,
+    "serving": "1 stick",
+    "barcode": null,
+    "potassium_mg": 370,
+    "calcium_mg": null,
+    "iron_mg": null,
+    "grams_per_unit": {
+      "pieces": 14
+    }
+  },
+  {
+    "name": "Quaker Crispy Minis Butter Popcorn",
+    "calories": 70,
+    "protein_g": 1,
+    "carbs_g": 10,
+    "fat_g": 2.5,
+    "fiber_g": 1,
+    "sugar_g": 1,
+    "sodium_mg": 130,
+    "serving_g": 15,
+    "serving": "15 g",
+    "barcode": null,
+    "potassium_mg": 50,
+    "calcium_mg": 30,
+    "iron_mg": 0.2,
+    "grams_per_unit": {}
+  },
+  {
+    "name": "Flourish Vanilla Protein Pancake Mix",
+    "calories": 270,
+    "protein_g": 23,
+    "carbs_g": 39,
+    "fat_g": 3.5,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "sodium_mg": 280,
+    "serving_g": 75,
+    "serving": "2/3 cup",
+    "barcode": null,
+    "potassium_mg": 225,
+    "calcium_mg": 300,
+    "iron_mg": 2.25,
+    "grams_per_unit": {
+      "cups": 112.5
+    }
+  },
+  {
+    "name": "Flourish Buttermilk Protein Pancake Mix",
+    "calories": 270,
+    "protein_g": 23,
+    "carbs_g": 38,
+    "fat_g": 4.5,
+    "fiber_g": 7,
+    "sugar_g": 1,
+    "sodium_mg": 230,
+    "serving_g": 75,
+    "serving": "2/3 cup",
+    "barcode": null,
+    "potassium_mg": 225,
+    "calcium_mg": 250,
+    "iron_mg": 2.25,
+    "grams_per_unit": {
+      "cups": 112.5
+    }
+  },
+  {
+    "name": "Madagascar Bourbon Vanilla Bean Paste (5 mL)",
+    "calories": 10,
+    "protein_g": 0,
+    "carbs_g": 3,
+    "fat_g": 0,
+    "fiber_g": null,
+    "sugar_g": 3,
+    "sodium_mg": null,
+    "serving_g": null,
+    "serving": "1 tsp / 5 mL",
+    "barcode": null,
+    "potassium_mg": 10,
+    "calcium_mg": null,
+    "iron_mg": null,
+    "grams_per_unit": {}
+  },
+  {
+    "name": "Nescafé Gold Espresso Original",
+    "calories": 5,
+    "protein_g": 0.2,
+    "carbs_g": 2,
+    "fat_g": 0,
+    "fiber_g": 1,
+    "sugar_g": null,
+    "sodium_mg": null,
+    "serving_g": 2,
+    "serving": "1 tsp",
+    "barcode": "055000377768",
+    "potassium_mg": 75,
+    "calcium_mg": null,
+    "iron_mg": null,
+    "grams_per_unit": {
+      "tsp": 2
+    }
+  },
+  {
+    "name": "Nescafé Gold Smooth",
+    "calories": 5,
+    "protein_g": 0.2,
+    "carbs_g": 2,
+    "fat_g": 0,
+    "fiber_g": 1,
+    "sugar_g": null,
+    "sodium_mg": null,
+    "serving_g": 2,
+    "serving": "1 tsp",
+    "barcode": "055000207669",
+    "potassium_mg": 75,
+    "calcium_mg": null,
+    "iron_mg": null,
+    "grams_per_unit": {
+      "tsp": 2
+    }
+  },
+  {
+    "name": "Robin Hood Original All-Purpose Flour",
+    "calories": 110,
+    "protein_g": 4,
+    "carbs_g": 21,
+    "fat_g": 0.5,
+    "fiber_g": 1,
+    "sugar_g": 0,
+    "sodium_mg": 0,
+    "serving_g": 30,
+    "serving": "3 tbsp",
+    "barcode": null,
+    "potassium_mg": 30,
+    "calcium_mg": 0,
+    "iron_mg": 1.25,
+    "grams_per_unit": {
+      "tbsp": 10,
+      "tsp": 3.3333333333333335,
+      "cups": 160
+    }
+  },
+  {
+    "name": "Dutchman’s Gold Wildflower Liquid Honey",
+    "calories": 60,
+    "protein_g": 0.1,
+    "carbs_g": 17,
+    "fat_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 16,
+    "sodium_mg": 0,
+    "serving_g": 20,
+    "serving": "1 tbsp",
+    "barcode": "067185210006",
+    "potassium_mg": 10,
+    "calcium_mg": 0,
+    "iron_mg": 0.1,
+    "grams_per_unit": {
+      "tbsp": 20,
+      "tsp": 6.666666666666667
+    }
+  },
+  {
+    "name": "Eagle Brand Low Fat Sweetened Condensed Milk (15 mL)",
+    "calories": 60,
+    "protein_g": 1,
+    "carbs_g": 13,
+    "fat_g": 1,
+    "fiber_g": 0,
+    "sugar_g": 12,
+    "sodium_mg": 15,
+    "serving_g": null,
+    "serving": "1 tbsp / 15 mL",
+    "barcode": null,
+    "potassium_mg": 75,
+    "calcium_mg": 50,
+    "iron_mg": 0,
+    "grams_per_unit": {}
+  },
+  {
+    "name": "Samyang Buldak Carbonara Ramen",
+    "calories": 560,
+    "protein_g": 9,
+    "carbs_g": 83,
+    "fat_g": 21,
+    "fiber_g": 2,
+    "sugar_g": 10,
+    "sodium_mg": 1510,
+    "serving_g": 130,
+    "serving": "1 package",
+    "barcode": null,
+    "potassium_mg": 250,
+    "calcium_mg": 50,
+    "iron_mg": 4.5,
+    "grams_per_unit": {
+      "pieces": 130
+    }
+  },
+  {
+    "name": "No Name Chunk Light Tuna in Water (drained)",
+    "calories": 50,
+    "protein_g": 13,
+    "carbs_g": 0,
+    "fat_g": 0,
+    "fiber_g": 0,
+    "sugar_g": 0,
+    "sodium_mg": null,
+    "serving_g": 55,
+    "serving": "1/3 cup drained",
+    "barcode": null,
+    "potassium_mg": null,
+    "calcium_mg": null,
+    "iron_mg": null,
+    "grams_per_unit": {
+      "cups": 165
+    }
+  }
+]
