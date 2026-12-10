@@ -1,1 +1,2 @@
-Bloom v1.2 — incremental label update. Back up all vaults before replacing files. 17 additional label records; conflicting saved records retained with verified-label alternatives. Volume records use mL, not grams. Historical records unchanged. Some older labels remain unreviewed. Device testing required. Micronutrients are reference details only.
+Bloom v1.3
+Upload all extracted files to the existing GitHub Pages repository. Back up regular, cycle and photo data first. New label editing, quick logging, date-picker meal copying and known micronutrient subtotals. Older logs are not backfilled. Remaining photo labels are not yet consolidated.
