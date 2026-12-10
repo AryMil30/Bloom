@@ -1,0 +1,400 @@
+[
+  {
+    "name": "Saputo Mozzarellissima",
+    "base": 30,
+    "values": [
+      90,
+      7,
+      1,
+      6,
+      0,
+      0,
+      210
+    ],
+    "category": "Dairy",
+    "unit": "g",
+    "conversions": {},
+    "barcode": "063549105407",
+    "micro": {
+      "potassium": 30,
+      "calcium": 200,
+      "iron": 0
+    },
+    "alias": null
+  },
+  {
+    "name": "Dempster’s protein bagel",
+    "base": 90,
+    "values": [
+      230,
+      18,
+      37,
+      2,
+      3,
+      5,
+      310
+    ],
+    "category": "Bread",
+    "unit": "g",
+    "conversions": {
+      "pieces": 90
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 225,
+      "calcium": 75,
+      "iron": 4
+    },
+    "alias": null
+  },
+  {
+    "name": "Cottage cheese 1% (½ cup)",
+    "base": 125,
+    "values": [
+      100,
+      14,
+      8,
+      1,
+      0,
+      8,
+      290
+    ],
+    "category": "Dairy",
+    "unit": "g",
+    "conversions": {
+      "cups": 250
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 250,
+      "calcium": 175,
+      "iron": 0.1
+    },
+    "alias": null
+  },
+  {
+    "name": "PC Greek plain 0% yogurt (½ cup)",
+    "base": 115,
+    "values": [
+      60,
+      12,
+      4,
+      0,
+      0,
+      3,
+      40
+    ],
+    "category": "Dairy",
+    "unit": "g",
+    "conversions": {
+      "cups": 230
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 175,
+      "calcium": 125,
+      "iron": 0
+    },
+    "alias": null
+  },
+  {
+    "name": "Lactantia protein milk (250 mL)",
+    "base": 250,
+    "values": [
+      130,
+      20,
+      10,
+      0.3,
+      0,
+      10,
+      100
+    ],
+    "category": "Dairy",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": "068200465715",
+    "micro": {
+      "potassium": 400,
+      "calcium": 600,
+      "iron": 0.2
+    },
+    "alias": null
+  },
+  {
+    "name": "Silk cashew/almond unsweetened",
+    "base": 250,
+    "values": [
+      90,
+      8,
+      1,
+      6,
+      0,
+      0,
+      150
+    ],
+    "category": "Dairy alternatives",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": null,
+    "micro": {
+      "potassium": 300,
+      "calcium": 300,
+      "iron": 2
+    },
+    "alias": null
+  },
+  {
+    "name": "PC Liquid Egg Whites",
+    "base": 100,
+    "values": [
+      45,
+      10,
+      1,
+      0,
+      0,
+      0,
+      160
+    ],
+    "category": "Protein",
+    "unit": "g",
+    "conversions": {
+      "cups": 300
+    },
+    "barcode": "060383063221",
+    "micro": {
+      "potassium": 125,
+      "calcium": 10,
+      "iron": 0
+    },
+    "alias": null
+  },
+  {
+    "name": "Hellmann’s Light Mayonnaise",
+    "base": 15,
+    "values": [
+      35,
+      0,
+      1,
+      3.5,
+      null,
+      1,
+      110
+    ],
+    "category": "Condiments",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": null,
+    "micro": {},
+    "alias": null
+  },
+  {
+    "name": "Worcestershire Sauce",
+    "base": 5,
+    "values": [
+      3,
+      0,
+      0,
+      0,
+      null,
+      1,
+      55
+    ],
+    "category": "Condiments",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": null,
+    "micro": {},
+    "alias": null
+  },
+  {
+    "name": "PB&Me powdered peanut butter",
+    "base": 15,
+    "values": [
+      60,
+      7,
+      5,
+      2,
+      2,
+      1,
+      2
+    ],
+    "category": "Pantry",
+    "unit": "g",
+    "conversions": {
+      "tbsp": 6,
+      "tsp": 2
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 175,
+      "calcium": 10,
+      "iron": 0.4
+    },
+    "alias": null
+  },
+  {
+    "name": "Unico Black Beans No Salt Added",
+    "base": 125,
+    "values": [
+      140,
+      9,
+      27,
+      1,
+      8,
+      0,
+      0
+    ],
+    "category": "Pantry",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": "067800002856",
+    "micro": {
+      "potassium": 350,
+      "calcium": 75,
+      "iron": 2.25
+    },
+    "alias": null
+  },
+  {
+    "name": "Leanfit Vegan Vanilla Protein",
+    "base": 34,
+    "values": [
+      120,
+      21,
+      7,
+      2,
+      5,
+      0,
+      300
+    ],
+    "category": "Protein",
+    "unit": "g",
+    "conversions": {
+      "scoops": 34
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 75,
+      "calcium": 100,
+      "iron": 6.5
+    },
+    "alias": null
+  },
+  {
+    "name": "Sun Lovin’ Medjool Dates",
+    "base": 40,
+    "values": [
+      110,
+      1,
+      30,
+      0,
+      3,
+      27,
+      0
+    ],
+    "category": "Fruit",
+    "unit": "g",
+    "conversions": {
+      "pieces": 20
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 260,
+      "calcium": 20,
+      "iron": 0.3
+    },
+    "alias": null
+  },
+  {
+    "name": "Catelli Protein Pasta (85 g dry)",
+    "base": 85,
+    "values": [
+      300,
+      17,
+      58,
+      2,
+      8,
+      2,
+      4
+    ],
+    "category": "Pasta",
+    "unit": "g",
+    "conversions": {},
+    "barcode": null,
+    "micro": {
+      "potassium": 400,
+      "calcium": 20,
+      "iron": 2.5
+    },
+    "alias": null
+  },
+  {
+    "name": "Pre-cooked white corn meal",
+    "base": 30,
+    "values": [
+      110,
+      2,
+      23,
+      1,
+      2,
+      0,
+      0
+    ],
+    "category": "Baking",
+    "unit": "g",
+    "conversions": {
+      "tbsp": 10
+    },
+    "barcode": null,
+    "micro": {
+      "potassium": 75,
+      "calcium": 0,
+      "iron": 0
+    },
+    "alias": null
+  },
+  {
+    "name": "Madagascar Bourbon Vanilla Bean Paste (5 mL)",
+    "base": 5,
+    "values": [
+      10,
+      0,
+      3,
+      0,
+      null,
+      3,
+      null
+    ],
+    "category": "Baking",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": null,
+    "micro": {
+      "potassium": 10
+    },
+    "alias": null
+  },
+  {
+    "name": "Eagle Brand Low Fat Sweetened Condensed Milk (15 mL)",
+    "base": 15,
+    "values": [
+      60,
+      1,
+      13,
+      1,
+      0,
+      12,
+      15
+    ],
+    "category": "Baking",
+    "unit": "mL",
+    "conversions": {},
+    "barcode": null,
+    "micro": {
+      "potassium": 75,
+      "calcium": 50,
+      "iron": 0
+    },
+    "alias": null
+  }
+]
